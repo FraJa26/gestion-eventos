@@ -1,0 +1,145 @@
+/* Paleta propia sobre Bootstrap: índigo como color de marca, buen contraste con texto blanco. */
+:root {
+  --marca: #3730a3;
+  --marca-oscura: #2e2a8a;
+  --marca-clara: #eef0ff;
+  --bs-link-color: #3730a3;
+  --bs-link-hover-color: #2e2a8a;
+  --bs-primary: #3730a3;
+  --bs-primary-rgb: 55, 48, 163;
+}
+
+body {
+  background: #f6f7fb;
+  color: #1f2430;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--marca);
+  --bs-btn-border-color: var(--marca);
+  --bs-btn-hover-bg: var(--marca-oscura);
+  --bs-btn-hover-border-color: var(--marca-oscura);
+  --bs-btn-active-bg: #272473;
+  --bs-btn-active-border-color: #272473;
+  --bs-btn-disabled-bg: var(--marca);
+  --bs-btn-disabled-border-color: var(--marca);
+  --bs-btn-focus-shadow-rgb: 55, 48, 163;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--marca);
+  --bs-btn-border-color: var(--marca);
+  --bs-btn-hover-bg: var(--marca);
+  --bs-btn-hover-border-color: var(--marca);
+}
+
+.progress-bar.bg-primary {
+  background-color: var(--marca) !important;
+}
+
+/* Barra de navegación */
+.barra-principal {
+  background: linear-gradient(90deg, #272473, var(--marca));
+}
+
+.barra-principal .nav-link {
+  border-radius: 0.5rem;
+  padding-inline: 0.9rem;
+}
+
+.barra-principal .nav-link.active {
+  background: rgba(255, 255, 255, 0.18);
+  font-weight: 600;
+}
+
+/* Portada */
+.hero {
+  background: radial-gradient(circle at 85% 15%, #5b54d6 0, transparent 45%), linear-gradient(135deg, #272473, var(--marca));
+  color: #fff;
+}
+
+.estadistica {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.1rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(20, 20, 60, 0.08);
+}
+
+.estadistica .bi {
+  color: var(--marca);
+  font-size: 1.4rem;
+}
+
+.estadistica-valor {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.estadistica-etiqueta {
+  color: #5b6272;
+  font-size: 0.9rem;
+}
+
+/* Tarjetas de evento */
+.tarjeta-evento {
+  border: 0;
+  border-radius: 1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tarjeta-evento:hover,
+.tarjeta-evento:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 0.6rem 1.4rem rgba(30, 30, 90, 0.14) !important;
+}
+
+.card {
+  border-radius: 1rem;
+  border: 0;
+}
+
+/* Insignias por tipo de evento: cada tipo tiene su color (y siempre lleva texto, no solo color) */
+.insignia-tipo {
+  font-weight: 600;
+  padding: 0.4em 0.7em;
+}
+.tipo-conferencia {
+  background: #e0e7ff;
+  color: #312e81;
+}
+.tipo-taller {
+  background: #d1fae5;
+  color: #065f46;
+}
+.tipo-seminario {
+  background: #fef3c7;
+  color: #854d0e;
+}
+
+/* Enlace para saltar al contenido (teclado) */
+.enlace-saltar {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 2000;
+  background: #fff;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+}
+
+/* Foco visible para quien navega con teclado */
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.modal-backdrop.show {
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta-evento {
+    transition: none;
+  }
+}
