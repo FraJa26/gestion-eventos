@@ -66,18 +66,3 @@ Rutas: `/` · `/eventos` · `/eventos/nuevo` · `/eventos/:id` · `/eventos/:id/
 | GET / POST / PUT / DELETE | `/eventos`, `/eventos/:id` | CRUD de eventos (al borrar se eliminan sus inscripciones con `_dependent`) |
 | GET / POST | `/participantes` | Listar y registrar participantes |
 | GET / POST / DELETE | `/inscripciones` (`?eventoId=1&_expand=participante`) | Consultar, crear y quitar inscripciones |
-
-## Cómo subirlo a GitHub
-
-```bash
-git remote add origin https://github.com/<tu-usuario>/gestion-eventos-universitarios.git
-git push -u origin main
-```
-
-El historial de commits ya está creado y sigue el formato `tipo: descripción` (feat, test, style, docs…). Antes de subirlo, si quieres que los commits aparezcan a tu nombre, configura tus datos y reescribe el autor:
-
-```bash
-git config user.name  "Tu Nombre"
-git config user.email "tu-correo@ejemplo.com"
-git rebase -r --root --exec 'git commit --amend --no-edit --reset-author'
-```
