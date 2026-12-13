@@ -1,0 +1,45 @@
+-----------------------------|---------|----------|---------|---------|-------------------
+File                         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------------------------|---------|----------|---------|---------|-------------------
+All files                    |   99.32 |    96.17 |   99.28 |   99.74 |                   
+ src                         |     100 |      100 |     100 |     100 |                   
+  App.jsx                    |     100 |      100 |     100 |     100 |                   
+  config.js                  |     100 |      100 |     100 |     100 |                   
+ src/api                     |     100 |    97.43 |     100 |     100 |                   
+  eventosService.js          |     100 |      100 |     100 |     100 |                   
+  http.js                    |     100 |    95.83 |     100 |     100 | 28                
+  inscripcionesService.js    |     100 |      100 |     100 |     100 |                   
+  participantesService.js    |     100 |      100 |     100 |     100 |                   
+ src/components              |   99.08 |    97.56 |     100 |     100 |                   
+  BuscadorEventos.jsx        |     100 |      100 |     100 |     100 |                   
+  CampoFormulario.jsx        |     100 |      100 |     100 |     100 |                   
+  ConfirmModal.jsx           |     100 |      100 |     100 |     100 |                   
+  ErrorMensaje.jsx           |     100 |      100 |     100 |     100 |                   
+  EstadoVacio.jsx            |     100 |      100 |     100 |     100 |                   
+  FormularioEvento.jsx       |     100 |      100 |     100 |     100 |                   
+  FormularioParticipante.jsx |   96.66 |    88.88 |     100 |     100 | 17                
+  Loader.jsx                 |     100 |        0 |     100 |     100 | 1                 
+  Navbar.jsx                 |     100 |      100 |     100 |     100 |                   
+  TablaInscritos.jsx         |     100 |      100 |     100 |     100 |                   
+  TarjetaEvento.jsx          |     100 |      100 |     100 |     100 |                   
+  Toasts.jsx                 |     100 |      100 |     100 |     100 |                   
+ src/context                 |     100 |    83.33 |     100 |     100 |                   
+  NotificacionesContext.jsx  |     100 |    83.33 |     100 |     100 | 19                
+ src/hooks                   |     100 |       80 |     100 |     100 |                   
+  useAsync.js                |     100 |    85.71 |     100 |     100 | 22                
+  useDebounce.js             |     100 |        0 |     100 |     100 | 4                 
+  useTituloPagina.js         |     100 |      100 |     100 |     100 |                   
+ src/pages                   |   98.59 |    95.04 |   97.29 |   99.25 |                   
+  EventoDetallePage.jsx      |   96.49 |    92.85 |    92.3 |   98.07 | 207               
+  EventoFormPage.jsx         |     100 |    93.33 |     100 |     100 | 34,66             
+  EventosPage.jsx            |     100 |       96 |     100 |     100 | 42                
+  InicioPage.jsx             |     100 |      100 |     100 |     100 |                   
+  NoEncontradaPage.jsx       |     100 |      100 |     100 |     100 |                   
+  ParticipantesPage.jsx      |     100 |    96.29 |     100 |     100 | 35                
+ src/utils                   |     100 |      100 |     100 |     100 |                   
+  conteos.js                 |     100 |      100 |     100 |     100 |                   
+  formato.js                 |     100 |      100 |     100 |     100 |                   
+  validaciones.js            |     100 |      100 |     100 |     100 |                   
+-----------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 13 passed, 13 total
