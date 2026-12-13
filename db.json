@@ -1,0 +1,116 @@
+{
+  "eventos": [
+    {
+      "id": 1,
+      "titulo": "Inteligencia Artificial en la Educación Superior",
+      "tipo": "Conferencia",
+      "fecha": "2027-01-12",
+      "hora": "18:00",
+      "lugar": "Auditorio Principal",
+      "cupo": 120,
+      "ponente": "Dra. Lucía Paredes",
+      "descripcion": "Panorama de cómo la IA está cambiando la enseñanza, la evaluación y la investigación en las universidades."
+    },
+    {
+      "id": 2,
+      "titulo": "Taller de Git y GitHub para equipos de trabajo",
+      "tipo": "Taller",
+      "fecha": "2027-01-15",
+      "hora": "15:00",
+      "lugar": "Laboratorio de Cómputo 3",
+      "cupo": 30,
+      "ponente": "Ing. Marcos Quispe",
+      "descripcion": "Práctica guiada de ramas, pull requests y resolución de conflictos con un proyecto real."
+    },
+    {
+      "id": 3,
+      "titulo": "Seminario de Ciberseguridad en Aplicaciones Web",
+      "tipo": "Seminario",
+      "fecha": "2027-01-20",
+      "hora": "10:00",
+      "lugar": "Aula Magna",
+      "cupo": 60,
+      "ponente": "Mg. Rosa Villanueva",
+      "descripcion": "SQL injection, XSS, CSRF y buenas prácticas para proteger aplicaciones web desde el diseño."
+    },
+    {
+      "id": 4,
+      "titulo": "Taller de React desde cero",
+      "tipo": "Taller",
+      "fecha": "2027-01-27",
+      "hora": "16:00",
+      "lugar": "Laboratorio de Cómputo 1",
+      "cupo": 25,
+      "ponente": "Ing. Diego Salazar",
+      "descripcion": "Componentes, props, estado y consumo de una API REST construyendo una pequeña aplicación."
+    },
+    {
+      "id": 5,
+      "titulo": "Innovación y Emprendimiento Universitario",
+      "tipo": "Conferencia",
+      "fecha": "2027-02-03",
+      "hora": "19:00",
+      "lugar": "Auditorio Principal",
+      "cupo": 150,
+      "ponente": "Lic. Andrea Rojas",
+      "descripcion": "Casos de estudiantes que convirtieron un proyecto de curso en un emprendimiento."
+    },
+    {
+      "id": 6,
+      "titulo": "Taller de UX/UI con Figma",
+      "tipo": "Taller",
+      "fecha": "2027-02-10",
+      "hora": "14:00",
+      "lugar": "Sala de Diseño",
+      "cupo": 20,
+      "ponente": "Dis. Valeria Campos",
+      "descripcion": "De los wireframes al prototipo interactivo: principios de usabilidad aplicados paso a paso."
+    },
+    {
+      "id": 7,
+      "titulo": "Seminario de Investigación Académica",
+      "tipo": "Seminario",
+      "fecha": "2027-02-17",
+      "hora": "09:00",
+      "lugar": "Sala de Conferencias B",
+      "cupo": 40,
+      "ponente": "Dr. Héctor Mendoza",
+      "descripcion": "Cómo plantear un problema de investigación, elegir una metodología y redactar con rigor."
+    },
+    {
+      "id": 8,
+      "titulo": "Datos y Ciencia: del dato a la decisión",
+      "tipo": "Conferencia",
+      "fecha": "2027-03-02",
+      "hora": "18:30",
+      "lugar": "Auditorio Principal",
+      "cupo": 100,
+      "ponente": "Mg. Camila Ortega",
+      "descripcion": "Introducción práctica al análisis de datos y a cómo se usa para tomar mejores decisiones."
+    }
+  ],
+  "participantes": [
+    { "id": 1, "nombre": "Ana Torres Medina", "correo": "ana.torres@ejemplo.edu.pe", "tipo": "Estudiante" },
+    { "id": 2, "nombre": "Luis Ramírez Soto", "correo": "luis.ramirez@ejemplo.edu.pe", "tipo": "Estudiante" },
+    { "id": 3, "nombre": "Carla Huamán Flores", "correo": "carla.huaman@ejemplo.edu.pe", "tipo": "Estudiante" },
+    { "id": 4, "nombre": "Jorge Mamani Cruz", "correo": "jorge.mamani@ejemplo.edu.pe", "tipo": "Estudiante" },
+    { "id": 5, "nombre": "Mg. Patricia Vargas León", "correo": "patricia.vargas@ejemplo.edu.pe", "tipo": "Docente" },
+    { "id": 6, "nombre": "Dr. Raúl Chávez Peña", "correo": "raul.chavez@ejemplo.edu.pe", "tipo": "Docente" },
+    { "id": 7, "nombre": "Sofía Delgado Rivas", "correo": "sofia.delgado@ejemplo.edu.pe", "tipo": "Estudiante" },
+    { "id": 8, "nombre": "Mateo Condori Apaza", "correo": "mateo.condori@ejemplo.edu.pe", "tipo": "Estudiante" }
+  ],
+  "inscripciones": [
+    { "id": 1, "eventoId": 1, "participanteId": 1, "fecha": "2026-12-01T10:15:00.000Z" },
+    { "id": 2, "eventoId": 1, "participanteId": 2, "fecha": "2026-12-01T11:40:00.000Z" },
+    { "id": 3, "eventoId": 1, "participanteId": 5, "fecha": "2026-12-02T09:05:00.000Z" },
+    { "id": 4, "eventoId": 2, "participanteId": 1, "fecha": "2026-12-03T14:20:00.000Z" },
+    { "id": 5, "eventoId": 2, "participanteId": 3, "fecha": "2026-12-03T16:45:00.000Z" },
+    { "id": 6, "eventoId": 2, "participanteId": 4, "fecha": "2026-12-04T08:30:00.000Z" },
+    { "id": 7, "eventoId": 3, "participanteId": 6, "fecha": "2026-12-05T12:00:00.000Z" },
+    { "id": 8, "eventoId": 3, "participanteId": 7, "fecha": "2026-12-05T13:10:00.000Z" },
+    { "id": 9, "eventoId": 4, "participanteId": 2, "fecha": "2026-12-06T09:50:00.000Z" },
+    { "id": 10, "eventoId": 4, "participanteId": 8, "fecha": "2026-12-06T10:25:00.000Z" },
+    { "id": 11, "eventoId": 6, "participanteId": 3, "fecha": "2026-12-07T15:35:00.000Z" },
+    { "id": 12, "eventoId": 7, "participanteId": 5, "fecha": "2026-12-08T11:00:00.000Z" }
+  ]
+}
