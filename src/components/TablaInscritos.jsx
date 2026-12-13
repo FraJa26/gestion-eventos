@@ -20,9 +20,9 @@ export default function TablaInscritos({ inscripciones, onQuitar }) {
         <thead>
           <tr>
             <th scope="col">Nombre</th>
-            <th scope="col">Correo</th>
-            <th scope="col">Tipo</th>
-            <th scope="col">Inscrito el</th>
+            <th scope="col" className="d-none d-md-table-cell">Correo</th>
+            <th scope="col" className="d-none d-md-table-cell">Tipo</th>
+            <th scope="col" className="d-none d-lg-table-cell">Inscrito el</th>
             <th scope="col">
               <span className="visually-hidden">Acciones</span>
             </th>
@@ -31,12 +31,17 @@ export default function TablaInscritos({ inscripciones, onQuitar }) {
         <tbody>
           {inscripciones.map(({ id, fecha, participante }) => (
             <tr key={id}>
-              <td className="fw-semibold">{participante?.nombre ?? 'Participante eliminado'}</td>
-              <td>{participante?.correo}</td>
               <td>
+                <div className="fw-semibold">{participante?.nombre ?? 'Participante eliminado'}</div>
+                <div className="d-md-none small text-secondary text-break">
+                  {participante?.correo} · {participante?.tipo}
+                </div>
+              </td>
+              <td className="d-none d-md-table-cell">{participante?.correo}</td>
+              <td className="d-none d-md-table-cell">
                 <span className="badge text-bg-light border">{participante?.tipo}</span>
               </td>
-              <td className="text-nowrap">{formatearFechaHora(fecha)}</td>
+              <td className="text-nowrap d-none d-lg-table-cell">{formatearFechaHora(fecha)}</td>
               <td className="text-end">
                 <button
                   type="button"

@@ -103,8 +103,12 @@ export default function ParticipantesPage() {
                     <thead>
                       <tr>
                         <th scope="col">Nombre</th>
-                        <th scope="col">Correo</th>
-                        <th scope="col">Tipo</th>
+                        <th scope="col" className="d-none d-md-table-cell">
+                          Correo
+                        </th>
+                        <th scope="col" className="d-none d-sm-table-cell">
+                          Tipo
+                        </th>
                         <th scope="col" className="text-end">
                           Eventos
                         </th>
@@ -113,9 +117,12 @@ export default function ParticipantesPage() {
                     <tbody>
                       {visibles.map((p) => (
                         <tr key={p.id}>
-                          <td className="fw-semibold">{p.nombre}</td>
-                          <td>{p.correo}</td>
                           <td>
+                            <div className="fw-semibold">{p.nombre}</div>
+                            <div className="d-md-none small text-secondary text-break">{p.correo}</div>
+                          </td>
+                          <td className="d-none d-md-table-cell">{p.correo}</td>
+                          <td className="d-none d-sm-table-cell">
                             <span className="badge text-bg-light border">{p.tipo}</span>
                           </td>
                           <td className="text-end">{data.conteo[p.id] || 0}</td>

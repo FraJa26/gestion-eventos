@@ -4,7 +4,9 @@
   --marca-oscura: #2e2a8a;
   --marca-clara: #eef0ff;
   --bs-link-color: #3730a3;
+  --bs-link-color-rgb: 55, 48, 163;
   --bs-link-hover-color: #2e2a8a;
+  --bs-link-hover-color-rgb: 46, 42, 138;
   --bs-primary: #3730a3;
   --bs-primary-rgb: 55, 48, 163;
 }
@@ -43,11 +45,17 @@ body {
 }
 
 .barra-principal .nav-link {
+  color: rgba(255, 255, 255, 0.88);
   border-radius: 0.5rem;
   padding-inline: 0.9rem;
 }
 
+.barra-principal .nav-link:hover {
+  color: #fff;
+}
+
 .barra-principal .nav-link.active {
+  color: #fff;
   background: rgba(255, 255, 255, 0.18);
   font-weight: 600;
 }
